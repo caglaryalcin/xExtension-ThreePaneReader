@@ -2,7 +2,7 @@
 	"name": "Three Pane Reader",
 	"author": "caglaryalcin",
 	"description": "An Inoreader-style three-pane reading layout for FreshRSS: navigation, article list, and article content side by side.",
-	"version": 1.17,
+	"version": "1.17.1",
 	"entrypoint": "ThreePaneReader",
 	"type": "user"
 }
